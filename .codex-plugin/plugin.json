@@ -1,0 +1,18 @@
+{
+  "name": "interfaces",
+  "version": "1.23.0",
+  "description": "Skills for building great product interfaces: typography, colors, layout, accessibility, UI polish, motion and writing.",
+  "author": {
+    "name": "Jakub Krehel",
+    "email": "jakub@kbo.sk"
+  },
+  "homepage": "https://interfaces.dev/",
+  "repository": "https://github.com/jakubkrehel/skills",
+  "license": "MIT",
+  "interface": {
+    "displayName": "interfaces",
+    "shortDescription": "Skills for building great product interfaces: typography, colors, layout, accessibility, UI polish, motion and writing.",
+    "developerName": "Jakub Krehel",
+    "category": "Developer Tools"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "interfaces",
+  "interface": {
+    "displayName": "interfaces"
+  },
+  "plugins": [
+    {
+      "name": "interfaces",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ShyNoKillz/interfaces-skills.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
