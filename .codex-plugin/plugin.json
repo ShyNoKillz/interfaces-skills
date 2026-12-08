@@ -1,6 +1,6 @@
 {
   "name": "interfaces",
-  "version": "1.23.0+fork.1",
+  "version": "1.25.0",
   "description": "Skills for building great product interfaces: typography, colors, layout, accessibility, UI polish, motion and writing.",
   "author": {
     "name": "Jakub Krehel",
